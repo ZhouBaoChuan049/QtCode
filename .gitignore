@@ -1,0 +1,56 @@
+
+# =========================
+# Qt Build Files
+# =========================
+
+# Build directories
+build/
+cmake-build-*/
+debug/
+release/
+
+# Qt Creator
+*.user
+*.user.*
+*.qbs.user
+*.pro.user
+
+# qmake generated files
+Makefile
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*.jsc
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+# Qt Creator
+.qtcreator/

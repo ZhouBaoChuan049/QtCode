@@ -1,0 +1,28 @@
+#ifndef WIDGET_H
+#define WIDGET_H
+
+#include <QWidget>
+#include <QString>
+#include <QPushButton>
+QT_BEGIN_NAMESPACE
+namespace Ui {
+class Widget;
+}
+QT_END_NAMESPACE
+
+class Widget : public QWidget
+{
+    Q_OBJECT
+
+public:
+    explicit Widget(QWidget *parent = nullptr);
+    ~Widget() override;
+public slots:
+    void OnMySignalHandle(const QString& text);
+signals:
+    void Signals(const QString& text);
+private:
+    Ui::Widget *ui;
+    QPushButton* button;
+};
+#endif // WIDGET_H
